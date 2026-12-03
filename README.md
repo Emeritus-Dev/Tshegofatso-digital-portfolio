@@ -19,7 +19,7 @@
 - [3. Architecture & Technology Stack](#3-architecture--technology-stack)
 - [4. Project Repositories & Evaluator Access](#4-project-repositories--evaluator-access)
 - [5. Portfolio Evidence & STAR Reflections](#5-portfolio-evidence--star-reflections)
-  - [5.1 Individual Entrepreneurial Project Charter](#51-individual-entrepreneurial-project-charter)
+  - [5.1 Individual & Sprint Project Charters (Post-1 Oct 2026)](#51-individual--sprint-project-charters-post-1-oct-2026)
   - [5.2 User Stories & Technical Task Breakdowns](#52-user-stories--technical-task-breakdowns)
   - [5.3 Product Backlog & Relational Persistence](#53-product-backlog--relational-persistence)
   - [5.4 Sprint Backlog & Delivery Traceability](#54-sprint-backlog--delivery-traceability)
@@ -126,7 +126,7 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 | # | Agile Component | Core Focus | Quick Jump |
 | :-: | :--- | :--- | :--- |
-| **01** | **Project Charter** | Solo governance, Kanban rules, Definition of Done (DoD), and deployment traceability. | [Evidence & STAR](#51-individual-entrepreneurial-project-charter) |
+| **01** | **Project Charters** | Post-1 Oct 2026 master & sprint charters, solo governance, DoD, and boundaries. | [Evidence & STAR](#51-individual--sprint-project-charters-post-1-oct-2026) |
 | **02** | **User Stories & Tasks** | Four multi-role user stories with 20 technical tasks and live UI screenshots. | [Evidence & STAR](#52-user-stories--technical-task-breakdowns) |
 | **03** | **Product Backlog** | MoSCoW prioritisation, Prisma relational schema, and live system health telemetry. | [Evidence & STAR](#53-product-backlog--relational-persistence) |
 | **04** | **Sprint Backlog** | Traceability matrix across Sprints 1–3 from UX architecture to Netlify release. | [Evidence & STAR](#54-sprint-backlog--delivery-traceability) |
@@ -134,16 +134,21 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 ---
 
-### 5.1 Individual Entrepreneurial Project Charter
+### 5.1 Individual & Sprint Project Charters (Post-1 Oct 2026)
 
-#### Primary Evidence
-- **Original Source Document:** [`docs/BE_Cortege_Agile_Project_Charter.docx`](docs/BE_Cortege_Agile_Project_Charter.docx)
+#### Primary Charter Documents (`docs/`, Post-1 October 2026)
+| Charter ID | Active Date Window | Charter Document | Focus Area |
+| :--- | :--- | :--- | :--- |
+| **CHARTER-01** | `01 Oct 2026 – 03 Dec 2026` | [`docs/Charter_01_Master_Venture_01_Oct_to_03_Dec_2026.docx`](docs/Charter_01_Master_Venture_01_Oct_to_03_Dec_2026.docx) | Master entrepreneurial charter, solo role separation, WIP limit, DoD & prototype boundaries. |
+| **CHARTER-02** | `12 Oct 2026 – 16 Oct 2026` | [`docs/Charter_02_Sprint1_Rider_Dispatch_12_Oct_to_16_Oct_2026.docx`](docs/Charter_02_Sprint1_Rider_Dispatch_12_Oct_to_16_Oct_2026.docx) | Sprint 1 charter: Cape Town dispatch, fleet tiers, Two-Way Boarding PIN (`#7316`), *Cortege Pulse* & `netlify.toml`. |
+| **CHARTER-03** | `23 Nov 2026 – 27 Nov 2026` | [`docs/Charter_03_Sprint2_Backend_Chauffeur_Admin_23_Nov_to_27_Nov_2026.docx`](docs/Charter_03_Sprint2_Backend_Chauffeur_Admin_23_Nov_to_27_Nov_2026.docx) | Sprint 2 charter: Express/Prisma/Socket.IO backend, Chauffeur Portal (`/driver`) & Command Centre (`/admin`). |
+| **CHARTER-04** | `30 Nov 2026 – 03 Dec 2026` | [`docs/Charter_04_Sprint3_Loyalty_Polish_Release_30_Nov_to_03_Dec_2026.docx`](docs/Charter_04_Sprint3_Loyalty_Polish_Release_30_Nov_to_03_Dec_2026.docx) | Sprint 3 charter: Loyalty, vouchers, Access Passport, Chauffeur Circle, Cape Town Passport, polish (`6bd5836`) & `1 Dec 2026` release. |
 
 1. **Venture Purpose & Vision:** Design and engineer a deterministic, high-security luxury mobility and fleet compliance platform within the **Black Elegance Group** ecosystem in Cape Town, resolving driver cancellations, surge volatility, pre-boarding safety gaps, and opaque chauffeur earnings.
 2. **Solo Role Separation:** Executed individually by **Tshegofatso Hlabela** across three disciplined operational hats:
-  - *Product Owner:* 40-module functional specification, MoSCoW prioritisation, and South African `NLTA / PRE / PrDP` regulatory alignment.
-  - *UI/UX & Frontend Architect:* Modular CSS3 design system, interactive Cape Town mapping, and *Cortege Pulse* offline credential vault.
-  - *Full-Stack & QA Engineer:* Express.js REST API, Socket.IO real-time dispatch layer, Prisma/SQLite database schema, and Netlify CI/CD.
+   - *Product Owner:* 40-module functional specification, MoSCoW prioritisation, and South African `NLTA / PRE / PrDP` regulatory alignment.
+   - *UI/UX & Frontend Architect:* Modular CSS3 design system, interactive Cape Town mapping, and *Cortege Pulse* offline credential vault.
+   - *Full-Stack & QA Engineer:* Express.js REST API, Socket.IO real-time dispatch layer, Prisma/SQLite database schema, and Netlify CI/CD.
 3. **Working Agreements & Kanban Cadence:** Enforced a strict **Work-in-Progress (WIP) limit of 2 active tasks**, regular GitHub commits (`Emeritus-Dev/beCortege`), daily stand-up logging, and transparent separation between live deployed features and unvalidated commercial assumptions.
 4. **Definition of Done (DoD):** A user story is marked *Completed* only when acceptance criteria pass, UI views render cleanly across mobile/desktop viewports, API inputs validate via Zod/JWT, commits push cleanly to GitHub, and visual evidence is captured.
 
@@ -153,11 +158,11 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 *Figures 5.1–5.2: Repository directory structure (`/web`, `/server`, `/backend`, `netlify.toml`) and live Netlify production deployment dashboard.*
 
-#### STAR Reflection — Project Charter
+#### STAR Reflection — Project Charters
 - **Situation:** At the start of the B.E. Cortege project in October 2026, I needed to translate an ambitious 40-module luxury e-hailing and fleet operations concept into a working software prototype as a solo developer while completing my IT In-Service Training in Cape Town. Without a multi-person team, there was a high risk of scope creep or unverified technical claims.
-- **Task:** My responsibility was to establish a structured Project Charter that defined clear boundaries, separated my duties into distinct Product Owner, UI/UX, and Engineering roles, enforced a strict Definition of Done, and kept commercial assumptions separate from demonstrated software.
-- **Action:** I drafted the charter before full-scale coding, enforcing a two-task WIP limit and structuring delivery across three monthly sprints. I anchored modules to real South African transport regulations (`NLTA` operating licences and `PrDP` permits) and maintained continuous version control on GitHub paired with Netlify preview builds.
-- **Result:** The charter prevented premature feature sprawl before core Rider, Chauffeur, and Command Centre flows were complete. It established objective traceability across 22 GitHub commits and live Netlify builds while keeping prototype boundaries transparent. I learnt that on a solo venture, an Agile charter acts as an essential self-governance contract that enforces discipline and quality.
+- **Task:** My responsibility was to establish a structured master charter and chronological sprint charters after 1 October 2026 that defined clear boundaries, separated my duties into distinct Product Owner, UI/UX, and Engineering roles, enforced a strict Definition of Done, and kept commercial assumptions separate from demonstrated software.
+- **Action:** I structured governance across `CHARTER-01` (full post-1 Oct cycle) and sprint charters `CHARTER-02` (12–16 Oct), `CHARTER-03` (23–27 Nov), and `CHARTER-04` (30 Nov – 03 Dec), enforcing a two-task WIP limit and anchoring modules to real South African transport regulations (`NLTA` operating licences and `PrDP` permits).
+- **Result:** The charters prevented premature feature sprawl before core Rider, Chauffeur, and Command Centre flows were complete. They established objective date-by-date traceability across 22 GitHub commits and live Netlify builds while keeping prototype boundaries transparent. I learnt that on a solo venture, clear charters act as an essential governance contract that enforces discipline and quality.
 
 ---
 
@@ -268,9 +273,9 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 #### Primary Evidence — Sprint Traceability Matrix
 | Sprint | Period | Sprint Goal | Key Deliverables & GitHub Commit Evidence | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sprint 1** | Oct 2026 | Discovery, UX Architecture & Core Rider Dispatch | 40-module blueprint, modular CSS3 system, Cape Town map & Haversine estimation, *Two-Way Boarding PIN*, *Cortege Pulse*, `netlify.toml` setup. | Completed |
-| **Sprint 2** | Nov 2026 | Full-Stack Backend, Chauffeur Portal & Command Centre | Express.js REST API, Prisma ORM (`dev.db`), JWT/Zod validation, Socket.IO events, Chauffeur Portal (`/driver`), Command Centre (`/admin`). | Completed |
-| **Sprint 3** | Dec 2026 | Ecosystem Modules, Visual Polish & Cloud Deployment | Membership, Vouchers, Access Passport, Chauffeur Circle, Cape Town Passport, visual polish (`6bd5836`), production publish on `becortege.netlify.app` (`1 Dec 2026`). | Completed |
+| **Sprint 1** | Oct 2026 | Discovery, UX Architecture & Core Rider Dispatch | 40-module blueprint, modular CSS3 system, Cape Town map & Haversine estimation, *Two-Way Boarding PIN*, *Cortege Pulse*, `netlify.toml` setup (`CHARTER-02`). | Completed |
+| **Sprint 2** | Nov 2026 | Full-Stack Backend, Chauffeur Portal & Command Centre | Express.js REST API, Prisma ORM (`dev.db`), JWT/Zod validation, Socket.IO events, Chauffeur Portal (`/driver`), Command Centre (`/admin`) (`CHARTER-03`). | Completed |
+| **Sprint 3** | Dec 2026 | Ecosystem Modules, Visual Polish & Cloud Deployment | Membership, Vouchers, Access Passport, Chauffeur Circle, Cape Town Passport, visual polish (`6bd5836`), production publish on `becortege.netlify.app` (`1 Dec 2026`) (`CHARTER-04`). | Completed |
 
 #### STAR Reflection — Sprint Backlog
 - **Situation:** Delivering a multi-role full-stack application alongside full-time WIL responsibilities required sequencing work into timeboxed monthly sprints so UI routing stabilised before backend integration.
@@ -314,11 +319,13 @@ In accordance with academic integrity standards, this portfolio explicitly disti
 - **Commercial & Financial Assumptions:** ZAR fare tariffs (`R127`–`R395`), promo vouchers (`WELCOME50`, `CORTEGE100`, `CAPE250`, `ELEGANCE500`), maintenance reserves (`R3400`), service-recovery credits (`R150`), and wallet top-ups operate on simulated wallet ledgers rather than live PayFast/Stripe payment gateways or signed fleet contracts.
 - **Testing Scope:** Screenshots and commit logs verify functional user flows and local database connectivity; automated unit/load test suites and external security audits remain scheduled for future production hardening.
 
-### 6.2 Original Word Documents (`/docs`)
-- [`docs/BE_Cortege_Agile_Project_Charter.docx`](docs/BE_Cortege_Agile_Project_Charter.docx) — Individual Entrepreneurial Project Charter & Working Agreement
+### 6.2 Charter & Agile Logbook Documents (`/docs`)
+- [`docs/Charter_01_Master_Venture_01_Oct_to_03_Dec_2026.docx`](docs/Charter_01_Master_Venture_01_Oct_to_03_Dec_2026.docx) — Master Entrepreneurial Charter (`01 Oct 2026 – 03 Dec 2026`)
+- [`docs/Charter_02_Sprint1_Rider_Dispatch_12_Oct_to_16_Oct_2026.docx`](docs/Charter_02_Sprint1_Rider_Dispatch_12_Oct_to_16_Oct_2026.docx) — Sprint 1 Charter (`12 Oct 2026 – 16 Oct 2026`)
+- [`docs/Charter_03_Sprint2_Backend_Chauffeur_Admin_23_Nov_to_27_Nov_2026.docx`](docs/Charter_03_Sprint2_Backend_Chauffeur_Admin_23_Nov_to_27_Nov_2026.docx) — Sprint 2 Charter (`23 Nov 2026 – 27 Nov 2026`)
+- [`docs/Charter_04_Sprint3_Loyalty_Polish_Release_30_Nov_to_03_Dec_2026.docx`](docs/Charter_04_Sprint3_Loyalty_Polish_Release_30_Nov_to_03_Dec_2026.docx) — Sprint 3 Charter (`30 Nov 2026 – 03 Dec 2026`)
 - [`docs/BE_Cortege_Agile_Logbook_12_16_Oct_2026.docx`](docs/BE_Cortege_Agile_Logbook_12_16_Oct_2026.docx) — Sprint 1 Agile Logbook
 - [`docs/BE_Cortege_Agile_Logbook_23_27_Nov_2026.docx`](docs/BE_Cortege_Agile_Logbook_23_27_Nov_2026.docx) — Sprint 2 Agile Logbook
 - [`docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx`](docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx) — Sprint 3 Agile Logbook
 
 [⬆ Back to top](#navigation-index)
-```[cite: 1, 2, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
