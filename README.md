@@ -52,7 +52,7 @@ B.E. Cortege bridges these gaps by uniting **passengers**, **verified career cha
 > **Operational Service Area:** Cape Town Metropolitan Area — Cape Town CBD, V&A Waterfront, Bellville, Cape Town Stadium, Table Mountain, Camps Bay, Winelands, and Cape Town International Airport (CPT).
 
 <div align="center">
-  <img src="assets/01-rider-home.jpg" alt="B.E. Cortege Cape Town Dispatch Interface" width="320" />
+  <img src="01-rider-home.png" alt="B.E. Cortege Cape Town Dispatch Interface" width="320" />
   <br />
   <em>Figure 1.1: Rider Home interface centered on Cape Town CBD (CPUT / Zonnebloem precinct) featuring Ride Now, Arrival Assurance, Reserve & Return, and GuestPass.</em>
 </div>
@@ -149,7 +149,7 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 | GitHub Repository Commit Traceability (`22 Commits`) | Netlify Continuous Deployment (`1 Dec 2026`) |
 | :---: | :---: |
-| ![GitHub Repo](assets/14-github-repo.png) | ![Netlify Deploy](assets/15-netlify-deploy.png) |
+| ![GitHub Repo](14-github-repo.png) | ![Netlify Deploy](15-netlify-deploy.png) |
 
 *Figures 5.1–5.2: Repository directory structure (`/web`, `/server`, `/backend`, `netlify.toml`) and live Netlify production deployment dashboard.*
 
@@ -177,7 +177,7 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 | Default Fleet Tiers | Route Pricing (`V&A Waterfront → Bellville`) | Cabin Preferences & Chauffeur Selection |
 | :---: | :---: | :---: |
-| ![Default Fleet](assets/02-default-fleet.jpg) | ![Route Bellville](assets/03-route-bellville.png) | ![Cabin and Driver](assets/04-cabin-driver.png) |
+| ![Default Fleet](02-default-fleet.png) | ![Route Bellville](03-route-bellville.png) | ![Cabin and Driver](04-cabin-driver.png) |
 
 ##### User Story 2: Boarding Verification, Offline Resilience & Continuity Controls (Safety Journey)
 > **As a** passenger boarding a vehicle in low-signal precincts or airports, **I want** a Two-Way Boarding PIN, a verifiable Chauffeur Passport, offline credential caching, and instant re-dispatch/SOS controls **so that** I can board and travel safely even without cellular connectivity.
@@ -191,7 +191,7 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 | Driver Matching State | Boarding PIN `#7316`, Pulse & Continuity | Live Route Progress (`To Bellville`) |
 | :---: | :---: | :---: |
-| ![Finding Cortege](assets/05-finding-cortege.png) | ![Boarding PIN](assets/06-boarding-pin.png) | ![Trip Progress](assets/07-trip-bellville.jpg) |
+| ![Finding Cortege](05-finding-cortege.png) | ![Boarding PIN](06-boarding-pin.png) | ![Trip Progress](07-trip-bellville.png) |
 
 ##### User Story 3: Membership Assurance, Wallet Vouchers, Accessibility & Chauffeur Circle (Account & Loyalty Journey)
 > **As a** returning executive or high-support rider, **I want to** manage my ZAR wallet and promo vouchers, configure non-clinical accessibility preferences, prioritise trusted chauffeurs, and claim automated service-recovery credits **so that** every trip matches my personal standards.
@@ -205,11 +205,11 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 | Account & Privacy Hub | Gold Membership & Service Recovery | ZAR Wallet & Voucher Redemption |
 | :---: | :---: | :---: |
-| ![Account Hub](assets/08-account-hub.png) | ![Membership and Recovery](assets/09-membership-recovery.png) | ![Payments and Vouchers](assets/10-payments-vouchers.png) |
+| ![Account Hub](08-account-hub.png) | ![Membership and Recovery](09-membership-recovery.png) | ![Payments and Vouchers](10-payments-vouchers.png) |
 
 | Cortege Access Passport | My Chauffeur Circle | My Rides & Cape Town Passport |
 | :---: | :---: | :---: |
-| ![Accessibility Passport](assets/11-accessibility-passport.png) | ![Chauffeur Circle](assets/12-chauffeur-circle.png) | ![My Rides Passport](assets/13-my-rides-passport.png) |
+| ![Accessibility Passport](11-accessibility-passport.png) | ![Chauffeur Circle](12-chauffeur-circle.png) | ![My Rides Passport](13-my-rides-passport.png) |
 
 ##### User Story 4: Chauffeur Prosperity, Compliance & Regulatory Fleet Command (Operations & Admin Journey)
 > **As a** licensed career chauffeur and fleet operations administrator, **I want to** calculate net earnings after fuel and maintenance deductions, verify `PrDP / PRE` permits, and enforce NLTA compliance lockouts **so that** chauffeurs operate sustainably and unverified vehicles are blocked from dispatch.
@@ -223,11 +223,11 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 | Chauffeur Passport & Fatigue | Chauffeur Safety Centre | True Net Prosperity Calculator |
 | :---: | :---: | :---: |
-| ![Chauffeur Passport](assets/16-chauffeur-passport.png) | ![Chauffeur Safety](assets/17-chauffeur-safety.png) | ![Chauffeur Prosperity](assets/19-chauffeur-prosperity.png) |
+| ![Chauffeur Passport](16-chauffeur-passport.png) | ![Chauffeur Safety](17-chauffeur-safety.png) | ![Chauffeur Prosperity](19-chauffeur-prosperity.png) |
 
 | Chauffeur Live Dispatch Queue (`Drive`) | Dark-Mode Chauffeur Account | Cortege Command Centre (`/admin`) |
 | :---: | :---: | :---: |
-| ![Chauffeur Dispatch Queue](assets/21-chauffeur-dispatch-queue.png) | ![Chauffeur Account](assets/20-chauffeur-account.png) | ![Command Centre](assets/18-command-centre.png) |
+| ![Chauffeur Dispatch Queue](21-chauffeur-dispatch-queue.png) | ![Chauffeur Account](20-chauffeur-account.png) | ![Command Centre](18-command-centre.png) |
 
 #### STAR Reflection — User Stories & Tasks
 - **Situation:** B.E. Cortege serves three distinct user roles—riders, chauffeurs, and fleet administrators—across a 40-module functional blueprint. Without clear user stories anchored to specific human goals, the platform risked becoming a disconnected set of screens.
@@ -253,7 +253,7 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 #### Relational Schema & Telemetry Evidence
 - **Prisma ORM Models (`/server/prisma/schema.prisma`):** Defines structured entities for `User`, `Ride`, `ChauffeurProfile`, `WalletTransaction`, `Voucher`, and `SafetyIncident`.
-- **Live System Health Proof:** Confirmed in the Command Centre screenshot (`assets/18-command-centre.png`: `API & Socket.IO: OPERATIONAL`, `Database (Prisma): SQLITE_PRISMA_CONNECTED`, `Intelligent Dispatch: ONLINE`).
+- **Live System Health Proof:** Confirmed in the Command Centre screenshot (`18-command-centre.png`: `API & Socket.IO: OPERATIONAL`, `Database (Prisma): SQLITE_PRISMA_CONNECTED`, `Intelligent Dispatch: ONLINE`).
 
 #### STAR Reflection — Product Backlog
 - **Situation:** Managing a 40-module product specification as a solo engineer required strict prioritisation so foundational booking, security, and database layers were completed before secondary luxury modules.
@@ -321,3 +321,4 @@ In accordance with academic integrity standards, this portfolio explicitly disti
 - [`docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx`](docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx) — Sprint 3 Agile Logbook
 
 [⬆ Back to top](#navigation-index)
+```[cite: 1, 2, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
