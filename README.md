@@ -23,7 +23,7 @@
   - [5.2 User Stories & Technical Task Breakdowns](#52-user-stories--technical-task-breakdowns)
   - [5.3 Product Backlog & Relational Persistence](#53-product-backlog--relational-persistence)
   - [5.4 Sprint Backlog & Delivery Traceability](#54-sprint-backlog--delivery-traceability)
-  - [5.5 Agile Logbooks & Sprint Retrospectives](#55-agile-logbooks--sprint-retrospectives)
+  - [5.5 Weekly Agile Logbooks (1 Oct – 2 Dec 2026)](#55-weekly-agile-logbooks-1-oct--2-dec-2026)
 - [6. Evidence Limits & Original Source Documents](#6-evidence-limits--original-source-documents)
 
 ---
@@ -130,7 +130,7 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 | **02** | **User Stories & Tasks** | Four multi-role user stories with 20 technical tasks and live UI screenshots. | [Evidence & STAR](#52-user-stories--technical-task-breakdowns) |
 | **03** | **Product Backlog** | MoSCoW prioritisation, Prisma relational schema, and live system health telemetry. | [Evidence & STAR](#53-product-backlog--relational-persistence) |
 | **04** | **Sprint Backlog** | Traceability matrix across Sprints 1–3 from UX architecture to Netlify release. | [Evidence & STAR](#54-sprint-backlog--delivery-traceability) |
-| **05** | **Agile Logbook** | Dated sprint stand-ups, Kanban snapshots, walkthroughs, and retrospectives. | [Evidence & STAR](#55-agile-logbooks--sprint-retrospectives) |
+| **05** | **Weekly Agile Logbooks** | Ten weekly logbooks (`1 Oct – 2 Dec 2026`) with taskboards, walkthroughs & stand-ups. | [Evidence & STAR](#55-weekly-agile-logbooks-1-oct--2-dec-2026) |
 
 ---
 
@@ -285,25 +285,27 @@ Following the **Assessment 2** rubric, each Agile component below documents prim
 
 ---
 
-### 5.5 Agile Logbooks & Sprint Retrospectives
+### 5.5 Weekly Agile Logbooks (1 Oct – 2 Dec 2026)
 
-#### Primary Evidence
-- **Original Source Documents:**
-  - [`docs/BE_Cortege_Agile_Logbook_12_16_Oct_2026.docx`](docs/BE_Cortege_Agile_Logbook_12_16_Oct_2026.docx)
-  - [`docs/BE_Cortege_Agile_Logbook_23_27_Nov_2026.docx`](docs/BE_Cortege_Agile_Logbook_23_27_Nov_2026.docx)
-  - [`docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx`](docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx)
-
-| Logbook Period | Sprint Focus | Key Stand-Up Milestones | Retrospective Lesson & Action Taken |
+#### Primary Weekly Logbook Documents (`logbooks/`, 1 Oct – 2 Dec 2026)
+| Week | Date Window | Weekly Logbook Document | Primary Focus |
 | :--- | :--- | :--- | :--- |
-| **12–16 Oct 2026** | Sprint 1: Rider UX & Dispatch | Built Cape Town route plotting, fleet tiers, boarding PIN caching, and `netlify.toml`. | **Lesson:** Avoid paid map billing via Esri tiles + Haversine math; separate UI polish from core logic. |
-| **23–27 Nov 2026** | Sprint 2: Backend & Portals | Built `/server` Express API, Prisma SQLite schema, JWT/Zod auth, Socket.IO, `/driver`, and `/admin`. | **Lesson:** Implemented graceful frontend fallback so Netlify preview works seamlessly when local server is offline. |
-| **30 Nov – 3 Dec 2026** | Sprint 3: Polish & Release | Completed Phase 3 modules, pushed commit `6bd5836`, published on `1 Dec 2026`, captured clean UI evidence. | **Lesson:** Enforced a strict feature freeze after `6bd5836` and patched UI label copy before final capture. |
+| **Week 1** | `1 Oct – 2 Oct 2026` | [`logbooks/Logbook_Week01_01_Oct_to_02_Oct_2026.docx`](logbooks/Logbook_Week01_01_Oct_to_02_Oct_2026.docx) | WIL placement start, solo repo baseline & 40-module scope alignment. |
+| **Week 2** | `5 Oct – 9 Oct 2026` | [`logbooks/Logbook_Week02_05_Oct_to_09_Oct_2026.docx`](logbooks/Logbook_Week02_05_Oct_to_09_Oct_2026.docx) | Cape Town map dispatch, fleet tiers & route fare estimation. |
+| **Week 3** | `12 Oct – 16 Oct 2026` | [`logbooks/Logbook_Week03_12_Oct_to_16_Oct_2026.docx`](logbooks/Logbook_Week03_12_Oct_to_16_Oct_2026.docx) | Two-Way Boarding PIN (`#7316`), *Cortege Pulse* offline cache, Continuity/SOS & `netlify.toml`. |
+| **Week 4** | `19 Oct – 23 Oct 2026` | [`logbooks/Logbook_Week04_19_Oct_to_23_Oct_2026.docx`](logbooks/Logbook_Week04_19_Oct_to_23_Oct_2026.docx) | Prisma schema design, API route planning & compliance prep. |
+| **Week 5** | `26 Oct – 30 Oct 2026` | [`logbooks/Logbook_Week05_26_Oct_to_30_Oct_2026.docx`](logbooks/Logbook_Week05_26_Oct_to_30_Oct_2026.docx) | `/server` scaffold, Prisma/SQLite setup & portfolio structure alignment. |
+| **Week 6** | `2 Nov – 6 Nov 2026` | [`logbooks/Logbook_Week06_02_Nov_to_06_Nov_2026.docx`](logbooks/Logbook_Week06_02_Nov_to_06_Nov_2026.docx) | Express REST API, Prisma SQLite persistence, JWT/Zod/Helmet & Socket.IO. |
+| **Week 7** | `9 Nov – 13 Nov 2026` | [`logbooks/Logbook_Week07_09_Nov_to_13_Nov_2026.docx`](logbooks/Logbook_Week07_09_Nov_to_13_Nov_2026.docx) | Chauffeur Passport (`PrDP/PRE`), fatigue/maintenance tracker, prosperity calculator, dispatch queue & safety centre. |
+| **Week 8** | `16 Nov – 20 Nov 2026` | [`logbooks/Logbook_Week08_16_Nov_to_20_Nov_2026.docx`](logbooks/Logbook_Week08_16_Nov_to_20_Nov_2026.docx) | Command Centre (`/admin`), NLTA compliance suspension controls & offline fallback hardening. |
+| **Week 9** | `23 Nov – 27 Nov 2026` | [`logbooks/Logbook_Week09_23_Nov_to_27_Nov_2026.docx`](logbooks/Logbook_Week09_23_Nov_to_27_Nov_2026.docx) | Account hub, Gold Tier membership, vouchers, Access Passport, Chauffeur Circle & Cape Town Passport. |
+| **Week 10** | `30 Nov – 2 Dec 2026` | [`logbooks/Logbook_Week10_30_Nov_to_02_Dec_2026.docx`](logbooks/Logbook_Week10_30_Nov_to_02_Dec_2026.docx) | Visual polish commit `6bd5836`, Netlify publish on `1 Dec 2026` & GitHub portfolio readiness through `2 Dec 2026`. |
 
-#### STAR Reflection — Agile Logbook
-- **Situation:** Working solo across three months created a risk of losing track of daily architectural decisions, blockers, and technical trade-offs.
-- **Task:** My responsibility was to maintain dated Agile Logbooks across Sprints 1–3 recording daily progress, impediments, walkthrough checks, and retrospective improvements.
-- **Action:** I recorded daily stand-up entries aligned with my GitHub commit timeline, documenting both completed increments and prototype constraints (such as local SQLite execution and simulated tariff rates).
-- **Result:** The three dated logbooks provide an auditable chronological record linking daily engineering decisions directly to repository commits and live deployment timestamps. I learnt that honest Agile logging builds credible documentation and keeps solo execution accountable.
+#### STAR Reflection — Weekly Agile Logbooks
+- **Situation:** Working solo across ten weeks from 1 October to 2 December 2026 created a risk of losing track of daily architectural decisions, blockers, and technical trade-offs.
+- **Task:** My responsibility was to maintain structured weekly Agile logbooks recording taskboards, walkthrough questions, daily stand-ups, and retrospective improvements.
+- **Action:** I recorded daily stand-up entries across each week aligned with my GitHub commit timeline, documenting both completed increments and prototype constraints (such as local SQLite execution and simulated tariff rates).
+- **Result:** The ten weekly logbooks provide a granular week-by-week record linking daily engineering decisions directly to repository commits and live deployment timestamps. I learnt that honest Agile logging builds credible documentation and keeps solo execution accountable.
 
 [⬆ Back to top](#navigation-index)
 
@@ -319,13 +321,21 @@ In accordance with academic integrity standards, this portfolio explicitly disti
 - **Commercial & Financial Assumptions:** ZAR fare tariffs (`R127`–`R395`), promo vouchers (`WELCOME50`, `CORTEGE100`, `CAPE250`, `ELEGANCE500`), maintenance reserves (`R3400`), service-recovery credits (`R150`), and wallet top-ups operate on simulated wallet ledgers rather than live PayFast/Stripe payment gateways or signed fleet contracts.
 - **Testing Scope:** Screenshots and commit logs verify functional user flows and local database connectivity; automated unit/load test suites and external security audits remain scheduled for future production hardening.
 
-### 6.2 Charter & Agile Logbook Documents (`/docs`)
+### 6.2 Charter & Weekly Logbook Documents (`docs/` & `logbooks/`)
 - [`docs/Charter_01_Master_Venture_01_Oct_to_03_Dec_2026.docx`](docs/Charter_01_Master_Venture_01_Oct_to_03_Dec_2026.docx) — Master Entrepreneurial Charter (`01 Oct 2026 – 03 Dec 2026`)
 - [`docs/Charter_02_Sprint1_Rider_Dispatch_12_Oct_to_16_Oct_2026.docx`](docs/Charter_02_Sprint1_Rider_Dispatch_12_Oct_to_16_Oct_2026.docx) — Sprint 1 Charter (`12 Oct 2026 – 16 Oct 2026`)
 - [`docs/Charter_03_Sprint2_Backend_Chauffeur_Admin_23_Nov_to_27_Nov_2026.docx`](docs/Charter_03_Sprint2_Backend_Chauffeur_Admin_23_Nov_to_27_Nov_2026.docx) — Sprint 2 Charter (`23 Nov 2026 – 27 Nov 2026`)
 - [`docs/Charter_04_Sprint3_Loyalty_Polish_Release_30_Nov_to_03_Dec_2026.docx`](docs/Charter_04_Sprint3_Loyalty_Polish_Release_30_Nov_to_03_Dec_2026.docx) — Sprint 3 Charter (`30 Nov 2026 – 03 Dec 2026`)
-- [`docs/BE_Cortege_Agile_Logbook_12_16_Oct_2026.docx`](docs/BE_Cortege_Agile_Logbook_12_16_Oct_2026.docx) — Sprint 1 Agile Logbook
-- [`docs/BE_Cortege_Agile_Logbook_23_27_Nov_2026.docx`](docs/BE_Cortege_Agile_Logbook_23_27_Nov_2026.docx) — Sprint 2 Agile Logbook
-- [`docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx`](docs/BE_Cortege_Agile_Logbook_30_Nov_03_Dec_2026.docx) — Sprint 3 Agile Logbook
+- [`logbooks/Logbook_Week01_01_Oct_to_02_Oct_2026.docx`](logbooks/Logbook_Week01_01_Oct_to_02_Oct_2026.docx) — Week 1 Logbook (`1 Oct – 2 Oct 2026`)
+- [`logbooks/Logbook_Week02_05_Oct_to_09_Oct_2026.docx`](logbooks/Logbook_Week02_05_Oct_to_09_Oct_2026.docx) — Week 2 Logbook (`5 Oct – 9 Oct 2026`)
+- [`logbooks/Logbook_Week03_12_Oct_to_16_Oct_2026.docx`](logbooks/Logbook_Week03_12_Oct_to_16_Oct_2026.docx) — Week 3 Logbook (`12 Oct – 16 Oct 2026`)
+- [`logbooks/Logbook_Week04_19_Oct_to_23_Oct_2026.docx`](logbooks/Logbook_Week04_19_Oct_to_23_Oct_2026.docx) — Week 4 Logbook (`19 Oct – 23 Oct 2026`)
+- [`logbooks/Logbook_Week05_26_Oct_to_30_Oct_2026.docx`](logbooks/Logbook_Week05_26_Oct_to_30_Oct_2026.docx) — Week 5 Logbook (`26 Oct – 30 Oct 2026`)
+- [`logbooks/Logbook_Week06_02_Nov_to_06_Nov_2026.docx`](logbooks/Logbook_Week06_02_Nov_to_06_Nov_2026.docx) — Week 6 Logbook (`2 Nov – 6 Nov 2026`)
+- [`logbooks/Logbook_Week07_09_Nov_to_13_Nov_2026.docx`](logbooks/Logbook_Week07_09_Nov_to_13_Nov_2026.docx) — Week 7 Logbook (`9 Nov – 13 Nov 2026`)
+- [`logbooks/Logbook_Week08_16_Nov_to_20_Nov_2026.docx`](logbooks/Logbook_Week08_16_Nov_to_20_Nov_2026.docx) — Week 8 Logbook (`16 Nov – 20 Nov 2026`)
+- [`logbooks/Logbook_Week09_23_Nov_to_27_Nov_2026.docx`](logbooks/Logbook_Week09_23_Nov_to_27_Nov_2026.docx) — Week 9 Logbook (`23 Nov – 27 Nov 2026`)
+- [`logbooks/Logbook_Week10_30_Nov_to_02_Dec_2026.docx`](logbooks/Logbook_Week10_30_Nov_to_02_Dec_2026.docx) — Week 10 Logbook (`30 Nov – 2 Dec 2026`)
 
 [⬆ Back to top](#navigation-index)
+```[cite: 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
